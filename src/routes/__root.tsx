@@ -77,10 +77,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Chocolate Monarch — European Pastries" },
+      { title: "Cake Fete — European Pastries" },
       { name: "description", content: "Handcrafted Italian-style pastries and premium cakes in Chennai." },
-      { name: "author", content: "Chocolate Monarch" },
-      { property: "og:site_name", content: "Chocolate Monarch" },
+      { name: "author", content: "Cake Fete" },
+      { property: "og:site_name", content: "Cake Fete" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

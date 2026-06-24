@@ -17,13 +17,13 @@ import { FloatingButtons } from "@/components/FloatingButtons";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Cake Fete Premium Cakes" },
+      { title: "Cake Fete — European Pastries & Premium Cakes" },
       {
         name: "description",
         content:
-          "Chocolate Monarch crafts handmade Italian-style pastries and premium cakes in Chennai — birthday, wedding, anniversary & designer cakes with doorstep delivery.",
+          "Cake Fete crafts handmade Italian-style pastries and premium cakes in Chennai — birthday, wedding, anniversary & designer cakes with doorstep delivery.",
       },
-      { property: "og:title", content: "Chocolate Monarch — European Pastries" },
+      { property: "og:title", content: "Cake Fete — European Pastries" },
       {
         property: "og:description",
         content:
@@ -39,7 +39,7 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Bakery",
-          name: "Chocolate Monarch",
+          name: "Cake Fete",
           description:
             "Premium European-style pastry boutique offering handcrafted cakes for every occasion.",
           servesCuisine: "Bakery, Pastries, Cakes",

@@ -17,14 +17,14 @@ export const site = {
   tagline: "Italian Pastries Welcomes You",
   subText: "Freshly Baked Goodness You Can't Resist",
   // --- Contact placeholders — update with real details ---
-  phoneDisplay: "+91 7200886659",
-  whatsappNumber: "+91 7200886659", // digits only, country code first
+  phoneDisplay: "+91 90000 00000",
+  whatsappNumber: "919000000000", // digits only, country code first
   email: "hello@cakefete.com",
   social: {
     facebook: "https://facebook.com",
     instagram: "https://instagram.com",
     youtube: "https://youtube.com",
-    whatsapp: "https://wa.me/+919566086659",
+    whatsapp: "https://wa.me/919000000000",
   },
   workHours: {
     days: "Monday - Sunday",
@@ -101,7 +101,7 @@ export const testimonials = [
     name: "Priya Raghavan",
     location: "Anna Nagar, Chennai",
     review:
-      "Thanks Chocolate Monarch for the wonderful birthday cake. The taste was fantastic and your service was amazing.",
+      "Thanks Cake Fete for the wonderful birthday cake. The taste was fantastic and your service was amazing.",
   },
   {
     name: "Arjun Mehta",
@@ -113,7 +113,7 @@ export const testimonials = [
     name: "Divya Shankar",
     location: "Periyar Nagar, Chennai",
     review:
-      "Premium quality, fresh ingredients, and on-time delivery. Chocolate Monarch never disappoints us.",
+      "Premium quality, fresh ingredients, and on-time delivery. Cake Fete never disappoints us.",
   },
   {
     name: "Karthik Iyer",
